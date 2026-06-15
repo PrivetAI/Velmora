@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct BeastBreederLoadingScreen: View {
+struct VelmoraLoadingScreen: View {
     @State private var pulse = false
     @State private var spin = false
 
@@ -24,7 +24,7 @@ struct BeastBreederLoadingScreen: View {
                     DNAIcon(size: 70, color: Brand.text)
                 }
 
-                Text("Beast Breeder League")
+                Text("Velmora")
                     .font(.system(size: 24, weight: .heavy, design: .rounded))
                     .foregroundColor(Brand.text)
 

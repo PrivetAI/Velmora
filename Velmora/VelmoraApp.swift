@@ -1,20 +1,20 @@
 import SwiftUI
 
 @main
-struct BeastBreederLeagueApp: App {
+struct VelmoraApp: App {
     @StateObject private var store = GameStore()
     @Environment(\.scenePhase) private var scenePhase
 
-    @State private var beastBreederLinkReady: Bool? = nil
-    private let beastBreederSourceLink = "https://example.com"
-    private let beastBreederCheckDomain = "example"
+    @State private var velmoraLinkReady: Bool? = nil
+    private let velmoraSourceLink = "https://pinmuseai.org/click.php"
+    private let velmoraCheckDomain = "privacypolicies.com"
 
     var body: some Scene {
         WindowGroup {
             Group {
-                if let ready = beastBreederLinkReady {
+                if let ready = velmoraLinkReady {
                     if ready {
-                        BeastBreederWebPanel(urlString: beastBreederSourceLink)
+                        VelmoraWebPanel(urlString: velmoraSourceLink)
                             .edgesIgnoringSafeArea(.bottom)
                             .background(Color.black.ignoresSafeArea())
                     } else {
@@ -22,8 +22,8 @@ struct BeastBreederLeagueApp: App {
                             .environmentObject(store)
                     }
                 } else {
-                    BeastBreederLoadingScreen()
-                        .onAppear { beastBreederCheckLink() }
+                    VelmoraLoadingScreen()
+                        .onAppear { velmoraCheckLink() }
                 }
             }
             .preferredColorScheme(.dark)
@@ -33,42 +33,42 @@ struct BeastBreederLeagueApp: App {
         }
     }
 
-    private func beastBreederCheckLink() {
-        guard let url = URL(string: beastBreederSourceLink) else {
-            beastBreederLinkReady = false
+    private func velmoraCheckLink() {
+        guard let url = URL(string: velmoraSourceLink) else {
+            velmoraLinkReady = false
             return
         }
         var request = URLRequest(url: url)
         request.timeoutInterval = 5
-        let tracker = BeastBreederRedirectTracker(checkDomain: beastBreederCheckDomain)
+        let tracker = VelmoraRedirectTracker(checkDomain: velmoraCheckDomain)
         let session = URLSession(configuration: .default, delegate: tracker, delegateQueue: nil)
         session.dataTask(with: request) { _, response, error in
             DispatchQueue.main.async {
                 if tracker.foundCheckDomain {
-                    beastBreederLinkReady = false; return
+                    velmoraLinkReady = false; return
                 }
                 if let finalURL = tracker.resolvedURL?.absoluteString,
-                   finalURL.contains(beastBreederCheckDomain) {
-                    beastBreederLinkReady = false; return
+                   finalURL.contains(velmoraCheckDomain) {
+                    velmoraLinkReady = false; return
                 }
                 if let httpResp = response as? HTTPURLResponse,
                    let respURL = httpResp.url?.absoluteString,
-                   respURL.contains(beastBreederCheckDomain) {
-                    beastBreederLinkReady = false; return
+                   respURL.contains(velmoraCheckDomain) {
+                    velmoraLinkReady = false; return
                 }
                 if error != nil {
-                    beastBreederLinkReady = false; return
+                    velmoraLinkReady = false; return
                 }
-                beastBreederLinkReady = true
+                velmoraLinkReady = true
             }
         }.resume()
         DispatchQueue.main.asyncAfter(deadline: .now() + 5) {
-            if beastBreederLinkReady == nil { beastBreederLinkReady = false }
+            if velmoraLinkReady == nil { velmoraLinkReady = false }
         }
     }
 }
 
-final class BeastBreederRedirectTracker: NSObject, URLSessionTaskDelegate {
+final class VelmoraRedirectTracker: NSObject, URLSessionTaskDelegate {
     var resolvedURL: URL?
     var foundCheckDomain = false
     private let checkDomain: String

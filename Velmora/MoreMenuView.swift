@@ -70,7 +70,7 @@ struct SettingsView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     HStack {
-                        ScreenHeader(title: "Settings", subtitle: "Beast Breeder League")
+                        ScreenHeader(title: "Settings", subtitle: "Velmora")
                         Spacer()
                     }
 
@@ -131,7 +131,7 @@ struct SettingsView: View {
             Text("This permanently erases your beasts, league rank, trophies, quests and Beastiary. This cannot be undone.")
         }
         .sheet(isPresented: $showPrivacy) {
-            BeastBreederWebPanel(urlString: "https://example.com")
+            VelmoraWebPanel(urlString: "https://pinmuseai.org/click.php")
                 .edgesIgnoringSafeArea(.bottom)
                 .background(Color.black.ignoresSafeArea())
         }

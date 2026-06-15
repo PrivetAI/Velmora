@@ -1,7 +1,7 @@
 import SwiftUI
 import WebKit
 
-struct BeastBreederWebPanel: UIViewRepresentable {
+struct VelmoraWebPanel: UIViewRepresentable {
     let urlString: String
 
     func makeUIView(context: Context) -> WKWebView {
