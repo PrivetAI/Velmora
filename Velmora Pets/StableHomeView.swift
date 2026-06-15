@@ -9,7 +9,7 @@ struct StableHomeView: View {
             VStack(spacing: 16) {
                 // Header + HUD
                 HStack(alignment: .top) {
-                    ScreenHeader(title: "Velmora", subtitle: "Season \(store.s.season)")
+                    ScreenHeader(title: "Velmora Pets", subtitle: "Season \(store.s.season)")
                     Spacer()
                 }
                 ResourceHUD().frame(maxWidth: .infinity, alignment: .leading)

@@ -24,7 +24,7 @@ struct VelmoraLoadingScreen: View {
                     DNAIcon(size: 70, color: Brand.text)
                 }
 
-                Text("Velmora")
+                Text("Velmora Pets")
                     .font(.system(size: 24, weight: .heavy, design: .rounded))
                     .foregroundColor(Brand.text)
 

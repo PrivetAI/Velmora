@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "E10000000000000000000001"
-               BuildableName = "Velmora.app"
-               BlueprintName = "Velmora"
-               ReferencedContainer = "container:Velmora.xcodeproj">
+               BuildableName = "Velmora Pets.app"
+               BlueprintName = "Velmora Pets"
+               ReferencedContainer = "container:Velmora Pets.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -44,9 +44,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "E10000000000000000000001"
-            BuildableName = "Velmora.app"
-            BlueprintName = "Velmora"
-            ReferencedContainer = "container:Velmora.xcodeproj">
+            BuildableName = "Velmora Pets.app"
+            BlueprintName = "Velmora Pets"
+            ReferencedContainer = "container:Velmora Pets.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,9 +61,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "E10000000000000000000001"
-            BuildableName = "Velmora.app"
-            BlueprintName = "Velmora"
-            ReferencedContainer = "container:Velmora.xcodeproj">
+            BuildableName = "Velmora Pets.app"
+            BlueprintName = "Velmora Pets"
+            ReferencedContainer = "container:Velmora Pets.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

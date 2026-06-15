@@ -95,7 +95,7 @@
 		A10000000000000000000041 /* VelmoraWebPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VelmoraWebPanel.swift; sourceTree = "<group>"; };
 		A20000000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		A30000000000000000000001 /* Velmora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Velmora.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A30000000000000000000001 /* Velmora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Velmora Pets.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -164,7 +164,7 @@
 				A20000000000000000000001 /* Assets.xcassets */,
 				A20000000000000000000002 /* Info.plist */,
 			);
-			path = "Velmora";
+			path = "Velmora Pets";
 			sourceTree = "<group>";
 		};
 		D10000000000000000000003 /* Products */ = {
@@ -190,8 +190,8 @@
 			);
 			dependencies = (
 			);
-			name = "Velmora";
-			productName = "Velmora";
+			name = "Velmora Pets";
+			productName = "Velmora Pets";
 			productReference = A30000000000000000000001 /* Velmora.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -419,7 +419,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Velmora/Info.plist";
+				INFOPLIST_FILE = "Velmora Pets/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -447,7 +447,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Velmora/Info.plist";
+				INFOPLIST_FILE = "Velmora Pets/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

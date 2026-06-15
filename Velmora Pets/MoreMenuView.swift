@@ -70,7 +70,7 @@ struct SettingsView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     HStack {
-                        ScreenHeader(title: "Settings", subtitle: "Velmora")
+                        ScreenHeader(title: "Settings", subtitle: "Velmora Pets")
                         Spacer()
                     }
 
