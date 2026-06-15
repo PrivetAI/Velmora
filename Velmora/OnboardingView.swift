@@ -5,7 +5,7 @@ struct OnboardingView: View {
     @State private var step = 0
 
     private let steps: [(title: String, body: String)] = [
-        ("Welcome, Breeder", "Run a competitive breeding stable and climb the ranked Beast Breeder League across seasons. Your goal: engineer champions and prove them on the ladder."),
+        ("Welcome, Breeder", "Run a competitive breeding stable and climb the ranked Velmora league across seasons. Your goal: engineer champions and prove them on the ladder."),
         ("Genetics is Everything", "Every beast carries a genotype: two alleles per locus for color, pattern, six stats, and four ability slots. Dominant genes show; recessive ones hide. Breed to engineer the stat-line and abilities you want."),
         ("Breed with Foresight", "Before committing a pairing, the Inheritance Preview shows offspring outcome probabilities that sum to 100% — including a 1-in-64 chance for a Prime variant with a stat surge."),
         ("Battle on the Ladder", "Assemble a 4-beast team and fight handcrafted ranked opponents through seven divisions. Master the six-affinity type wheel, status effects, switches, and field conditions."),
